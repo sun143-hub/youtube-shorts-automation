@@ -2,8 +2,6 @@ name: YouTube Shorts Automation
 
 on:
   workflow_dispatch:
-  schedule:
-    - cron: '0 4 * * *'
 
 jobs:
   render:
@@ -20,10 +18,9 @@ jobs:
 
       - name: Render video
         run: |
-          chmod +x scripts/render.sh
           bash scripts/render.sh
 
-      - name: Save finished video
+      - name: Upload finished video
         uses: actions/upload-artifact@v4
         with:
           name: fish-on-the-wall-video
