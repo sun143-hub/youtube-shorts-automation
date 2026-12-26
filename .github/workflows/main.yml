@@ -1,0 +1,15 @@
+
+name: YouTube Shorts Automation
+
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: '0 4 * * *'
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Start automation
+        run: echo "YouTube Shorts automation workflow is ready!"
+        
